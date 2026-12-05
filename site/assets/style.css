@@ -607,3 +607,11 @@ header .themeBtn,header .vpill,header .langSw{display:none}
 /* Befehlsblock im Offline-Abschnitt: umbrechen statt seitwaerts scrollen.
    Ein Befehl, den man nur durch Wischen ganz sieht, wird nicht gelesen. */
 .chainBox.cmd{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7}
+
+/* powered by C&W Web Services */
+.cwws-powered{display:flex;justify-content:center;padding:18px 0 0}
+.cwws-powered__in{display:inline-flex;align-items:center;gap:9px;color:var(--ink-60);text-decoration:none;opacity:.8;transition:opacity .25s}
+.cwws-powered__in:hover{opacity:1;color:var(--ink)}
+.cwws-powered__label{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+.cwws-powered__mark{width:22px;height:17px;flex:none;display:inline-block}
+.cwws-powered__name{font-weight:600;font-size:13px;letter-spacing:-.01em}

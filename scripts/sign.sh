@@ -52,14 +52,25 @@ fi
 cat SHA256SUMS.txt
 
 # Signiert werden die Pruefsummenliste und jede einzeln herunterladbare HTML-Datei
+# Eine HTML-Datei, die schon beide Signaturen traegt, wird nicht erneut
+# signiert: ML-DSA ist randomisiert, eine zweite Signatur waere eine andere
+# Datei - und die Seite druckt deren Pruefsumme ab. Die Liste wird immer neu
+# signiert, weil sie sich mit jedem Lauf aendert.
 SIGN=(SHA256SUMS.txt)
-for f in "${FILES[@]}"; do [[ "$f" == *.html ]] && SIGN+=("$f"); done
+for f in "${FILES[@]}"; do
+  [[ "$f" == *.html ]] || continue
+  if [[ -s "$f.minisig" && -s "$f.mldsa" ]]; then
+    echo "   $f ist bereits signiert - Signaturen werden beibehalten"
+  else
+    SIGN+=("$f")
+  fi
+done
 
 echo
 echo "-- Signieren, Passwort wird EINMAL abgefragt"
 minisign -S -s "$SECKEY" \
   -c "Omega Secure - OmegaSeedphrase ${VERSION}" \
-  -t "OmegaSeedphrase ${VERSION} - Omega Secure, D & M Solution Dynamics GmbH" \
+  -t "OmegaSeedphrase ${VERSION} - Omega Secure, C&W Software Labs AG" \
   -m "${SIGN[@]}"
 
 cd - >/dev/null

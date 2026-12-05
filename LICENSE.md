@@ -1,7 +1,7 @@
 # Lizenz
 
-Copyright © 2026 D & M Solution Dynamics GmbH, Warwitzstraße 9, 5023 Salzburg,
-Österreich · FN 664113 m · UID ATU82626106.
+Copyright © 2026 C&W Software Labs AG, Bundesplatz 4, 6300 Zug, Schweiz ·
+Handelsregister des Kantons Zug · UID CHE-101.808.011.
 
 Die hier veröffentlichten Dateien sind **einsehbar und unverändert
 weitergebbar, aber nicht zur Bearbeitung freigegeben**. Sie stehen **nicht**
@@ -32,8 +32,8 @@ unter einer Open-Source-Lizenz.
 
 Die verwendeten Marken, Wort- und Bildzeichen, Logos und Produktbezeichnungen —
 insbesondere „Omega" und „OmegaSeedphrase" sowie die in den Auslieferungsdateien
-enthaltenen Bilddateien — stehen **nicht im Eigentum** der D & M Solution
-Dynamics GmbH. Sie werden mit Zustimmung der jeweiligen Rechteinhaber
+enthaltenen Bilddateien — stehen **nicht im Eigentum** der C&W Software
+Labs AG. Sie werden mit Zustimmung der jeweiligen Rechteinhaber
 ausschließlich zum Zweck der Produktunterstützung verwendet.
 
 An diesen Zeichen werden **keinerlei Rechte eingeräumt**. Die Erlaubnis unter

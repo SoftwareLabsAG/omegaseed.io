@@ -1,0 +1,4 @@
+# OmegaSeedphrase 1.4.1
+# Pruefen:  minisign -Vm SHA256SUMS.txt -p omegaseed.pub  &&  sha256sum -c SHA256SUMS.txt
+
+9af3de36ba1988cdb6ae565fbac99cf5a836bb852e7b77783131bc3c8293e7cc  omegaseedphrase-deploy-v1.4.1.zip

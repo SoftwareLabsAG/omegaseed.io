@@ -33,6 +33,13 @@ DIR = pathlib.Path("dist") / VERSION
 # HTML-Datei - nicht eine feste Liste. Ein Release muss nicht immer
 # dieselben Dateien enthalten.
 TARGETS = [DIR / "SHA256SUMS.txt"] + sorted(DIR.glob("*.html"))
+# Eine HTML-Datei mit vorhandener .mldsa wird nicht erneut signiert: ML-DSA
+# ist randomisiert, eine zweite Signatur waere eine andere Datei - und die
+# Seite druckt deren Pruefsumme ab. Die Liste wird immer neu signiert.
+_keep = [t for t in TARGETS if t.suffix == ".html" and t.with_name(t.name + ".mldsa").exists()]
+for t in _keep:
+    print(f"   {t.name} ist bereits signiert - Signatur wird beibehalten")
+TARGETS = [t for t in TARGETS if t not in _keep]
 
 if not SECKEY.exists():
     sys.exit(f"Geheimer Schluessel nicht gefunden: {SECKEY}\n"

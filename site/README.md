@@ -111,14 +111,13 @@ den Erwerb der Hardware.
 
 | Feld | Wert |
 |---|---|
-| Geschaeftsfuehrung | Alexander Loebner |
+| Anbieterin | C&W Software Labs AG, Bundesplatz 4, 6300 Zug, Schweiz |
+| Geschaeftsfuehrung | Dennis Poschner |
 | E-Mail | dennis@cundw.io |
-| Firmenbuch | FN 664113 m, Landesgericht Salzburg |
-| UID | ATU82626106 |
-| Kammer | WKOe, WK Salzburg, Sparte Handel |
-| Gewerbebehoerde | Magistrat der Stadt Salzburg |
-| OeNACE 2025 | 46.50-0 Grosshandel mit Geraeten der IKT (seit 09.10.2025) |
-| Unternehmensgegenstand | Grosshandel mit Geraeten der Informations- und Kommunikationstechnik |
+| Handelsregister | Kanton Zug |
+| UID | CHE-101.808.011 |
+| Unternehmensgegenstand | Softwareentwicklung, Kuenstliche Intelligenz und Quantentechnologie |
+| Recht | Schweizerisches Recht, Gerichtsstand Zug; Datenschutz nach DSG, ergaenzend DSGVO |
 | Streitschlichtung | nimmt nicht teil |
 | Datenschutzbeauftragter | nicht bestellt (Art 37 DSGVO nicht einschlaegig) |
 | Hosting | DigitalOcean, Logfiles 14 Tage |

@@ -1,15 +1,15 @@
 {
   "name": "OmegaSeedphrase",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "released": "2026-12-05",
   "offline_file": "download/omegaseedphrase-offline.html",
-  "offline_sha256": "551a2ae8dc9f559a28e63b8184bc20c661d9dfd8b61ce9927fc73b224c0ce24f",
+  "offline_sha256": "0b6d62fbf16931e3eb183b0a3e6aa35ed25beac672c48875b9e0648c1fcea63c",
   "changelog": "changelog.html",
   "languages": [
     "de",
     "en"
   ],
   "offline_file_en": "download/omegaseedphrase-offline-en.html",
-  "offline_sha256_en": "167e7c7b44a3ca027298b9cb902d860de3cbffc92973507b49a6d9ec767378d2",
-  "offline_version": "1.4.1"
+  "offline_sha256_en": "ce8534e6f33cbf2b40a0a77e8f55aa0f0f480b30e87f9ecaaa9b3335c98bb6e4",
+  "offline_version": "1.4.2"
 }

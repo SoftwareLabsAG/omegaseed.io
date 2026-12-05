@@ -14,13 +14,14 @@ Hardware-Wallet oder Wallet-Software.
 
 | | |
 |---|---|
-| Anbieter | D & M Solution Dynamics GmbH, Warwitzstraße 9, 5023 Salzburg, Österreich |
-| Firmenbuch | FN 664113 m, Landesgericht Salzburg · UID ATU82626106 |
+| Anbieterin | C&W Software Labs AG, Bundesplatz 4, 6300 Zug, Schweiz |
+| Handelsregister | Kanton Zug · UID CHE-101.808.011 |
 | Impressum | <https://omegaseed.io/impressum.html> |
 | Signatur-Identität | Omega Secure |
 
 Die Signaturen tragen als vertrauenswürdigen Kommentar „Omega Secure,
-D & M Solution Dynamics GmbH". Steht dort etwas anderes, stimmt etwas nicht.
+C&W Software Labs AG" (bis Version 1.3.1: „Omega Secure, D & M Solution Dynamics
+GmbH"). Steht dort etwas anderes, stimmt etwas nicht.
 
 ---
 
@@ -108,8 +109,7 @@ Siehe [LICENSE.md](LICENSE.md) und deckungsgleich die
 [Nutzungsbedingungen](https://omegaseed.io/agb.html).
 
 Die Marken, Logos und Produktbezeichnungen — insbesondere „Omega" und
-„OmegaSeedphrase" — stehen **nicht im Eigentum** der D & M Solution Dynamics
-GmbH. Sie werden mit Zustimmung der Rechteinhaber verwendet. An ihnen werden
+„OmegaSeedphrase" — stehen **nicht im Eigentum** der C&W Software Labs AG. Sie werden mit Zustimmung der Rechteinhaber verwendet. An ihnen werden
 **keine Rechte eingeräumt**, auch nicht durch die Veröffentlichung hier.
 
 „OMDP39" bezeichnet einen technischen Standard; maßgeblich ist ausschließlich
