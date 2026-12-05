@@ -239,7 +239,7 @@ function fillDemoB24(){
 /* ============================================================
    4b) 33 WORDS -> 96 CHARACTERS
    ------------------------------------------------------------
-   Word position 1..2048  ->  +1000  ->  1001..3048 (always 4 digits)
+   Word index 0..2047 (position-1)  ->  +1000  ->  1000..3047 (always 4 digits)
    33 values concatenated      ->  132 decimal digits
    read as one number          ->  base 24  ->  96 characters
 
@@ -256,7 +256,7 @@ function words33From(text){
 }
 
 function encode33(positions){
-  const chain = positions.map(p=>String(p+1000)).join('');   // 132 Ziffern
+  const chain = positions.map(p=>String(p-1+1000)).join('');  // 132 Ziffern, Index 0..2047
   let n = BigInt(chain), out='';
   for(let i=0;i<96;i++){
     out = B24[Number(n % 24n)] + out;
@@ -271,7 +271,7 @@ function decode33(code){
   for(const ch of code) n = n*24n + BigInt(B24.indexOf(ch));
   const s = n.toString().padStart(132,'0');
   const out=[];
-  for(let i=0;i<132;i+=4) out.push(parseInt(s.slice(i,i+4),10)-1000);
+  for(let i=0;i<132;i+=4) out.push(parseInt(s.slice(i,i+4),10)-1000+1);
   return out;
 }
 
@@ -318,12 +318,12 @@ function convert33(){
       <td class="mono">${it.w}</td>
       <td class="m" style="text-align:right">${it.pos}</td>
       <td class="m" style="text-align:right;color:var(--ink-40)">+1000</td>
-      <td class="m" style="text-align:right;color:var(--red);font-weight:600">${it.pos+1000}</td>
+      <td class="m" style="text-align:right;color:var(--red);font-weight:600">${it.pos-1+1000}</td>
     </tr>`).join('');
 
   out.style.display='';
   out.innerHTML=`
-    <div class="chainStep"><span class="cn">1</span> Position + 1000</div>
+    <div class="chainStep"><span class="cn">1</span> (position − 1) + 1000</div>
     <div class="tblWrap" style="max-height:250px;overflow:auto">
       <table><thead><tr><th class="m">#</th><th>Word</th>
         <th class="m" style="text-align:right">Position</th>
